@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <!-- Grid -->
+  <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+    <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#000" stroke-width="1" opacity="0.1"/>
+  </pattern>
+  <rect width="100%" height="100%" fill="url(#grid)" />
+  <!-- Rhumb lines (Navigational lines) -->
+  <line x1="100" y1="100" x2="700" y2="600" stroke="#000" stroke-width="2" opacity="0.4"/>
+  <line x1="100" y1="600" x2="700" y2="200" stroke="#000" stroke-width="1" opacity="0.3"/>
+  <line x1="300" y1="100" x2="500" y2="700" stroke="#000" stroke-width="1" opacity="0.2"/>
+  <circle cx="400" cy="350" r="250" fill="none" stroke="#BC002D" stroke-width="1" opacity="0.6" stroke-dasharray="10 5"/>
+  <circle cx="400" cy="350" r="5" fill="#000"/>
+</svg>

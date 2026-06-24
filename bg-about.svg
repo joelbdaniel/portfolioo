@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Mountain 1 -->
+  <path d="M 50 600 L 300 200 L 550 600 Z" fill="#1a1a1a" opacity="0.03" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Mountain 2 -->
+  <path d="M 350 600 L 600 300 L 850 600 Z" fill="#1a1a1a" opacity="0.05" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Mountain ridges -->
+  <path d="M 300 200 L 350 400 L 400 350" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Mist (horizontal lines) -->
+  <line x1="0" y1="500" x2="800" y2="500" stroke="#000" stroke-width="1" opacity="0.3"/>
+  <line x1="100" y1="520" x2="700" y2="520" stroke="#000" stroke-width="2" opacity="0.2"/>
+  <line x1="200" y1="550" x2="800" y2="550" stroke="#000" stroke-width="1" opacity="0.4"/>
+</svg>

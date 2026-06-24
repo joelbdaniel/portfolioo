@@ -1,0 +1,109 @@
+/* Base Styles & Utilities */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    /* Base colour is now a slightly darker grey tint */
+    background-color: #B5B5B5;
+    color: #000000;
+}
+
+/* Custom Selection */
+::selection {
+    background-color: #BC002D;
+    color: #FFFFFF;
+}
+
+/* Ink Wash Background for Body (Grey tint with subtle black ink clouds) */
+.ink-wash-bg {
+    background: 
+        radial-gradient(circle at 10% 20%, rgba(0,0,0,0.06) 0%, transparent 20%),
+        radial-gradient(circle at 90% 80%, rgba(0,0,0,0.08) 0%, transparent 30%),
+        radial-gradient(circle at 50% 50%, rgba(0,0,0,0.05) 0%, transparent 50%),
+        #B5B5B5;
+    background-attachment: fixed;
+}
+
+/* Sakura Petals Animation (Black and Red Theme) */
+.sakura-petal {
+    position: absolute;
+    /* Default leaf is black/ink colored */
+    background: linear-gradient(135deg, rgba(30,30,30,0.9), rgba(0,0,0,0.8));
+    border-radius: 15px 0 15px 0;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+    animation: fall linear infinite;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0;
+}
+
+/* Crimson petals */
+.sakura-petal.crimson-tint {
+    background: linear-gradient(135deg, rgba(188,0,45,0.9), rgba(150,0,30,0.8));
+    box-shadow: 0 0 5px rgba(188,0,45,0.4);
+}
+
+@keyframes fall {
+    0% {
+        transform: translate(0, -10px) rotate(0deg) scale(0.5);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.8;
+    }
+    90% {
+        opacity: 0.5;
+    }
+    100% {
+        transform: translate(100px, 100vh) rotate(360deg) scale(1);
+        opacity: 0;
+    }
+}
+
+/* Smooth fade in for cloud overlay */
+#cloud-info.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #C0C0C0;
+}
+::-webkit-scrollbar-thumb {
+    background: #808080;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #BC002D;
+}
+
+/* Dark Mode Overrides */
+.dark body {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+.dark .ink-wash-bg {
+    background: 
+        radial-gradient(circle at 10% 20%, rgba(255,255,255,0.03) 0%, transparent 20%),
+        radial-gradient(circle at 90% 80%, rgba(255,255,255,0.04) 0%, transparent 30%),
+        radial-gradient(circle at 50% 50%, rgba(255,255,255,0.02) 0%, transparent 50%),
+        #1a1a1a; /* Dark shade of grey as requested */
+    background-attachment: fixed;
+}
+
+.dark .sakura-petal {
+    /* Petals invert to lighter grey/white in dark mode to contrast with dark bg */
+    background: linear-gradient(135deg, rgba(200,200,200,0.9), rgba(150,150,150,0.8));
+    box-shadow: 0 0 5px rgba(255,255,255,0.3);
+}
+
+.dark .sakura-petal.crimson-tint {
+    background: linear-gradient(135deg, rgba(220,20,60,0.9), rgba(188,0,45,0.8));
+    box-shadow: 0 0 5px rgba(220,20,60,0.4);
+}

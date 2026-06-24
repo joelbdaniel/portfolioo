@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600">
+  <circle cx="700" cy="250" r="150" fill="#BC002D" opacity="0.8"/>
+  <!-- Sweeping Wave 1 -->
+  <path d="M -100 500 Q 200 300 500 500 T 1100 400 L 1100 600 L -100 600 Z" fill="#1a1a1a" opacity="0.05"/>
+  <!-- Sweeping Wave 2 -->
+  <path d="M -100 550 Q 300 400 600 550 T 1100 450 L 1100 600 L -100 600 Z" fill="#1a1a1a" opacity="0.1"/>
+  <!-- Wave outlines -->
+  <path d="M -100 500 Q 200 300 500 500 T 1100 400" fill="none" stroke="#000" stroke-width="2"/>
+  <path d="M -100 550 Q 300 400 600 550 T 1100 450" fill="none" stroke="#000" stroke-width="4"/>
+</svg>
